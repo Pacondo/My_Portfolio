@@ -1,0 +1,1286 @@
+<!-- template top-->
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<!-- Title -->
+		<title>Pacondo Rote</title>
+		<!-- Favicon -->
+		<link rel="icon" type="image/png" href="assets/images/logo/logos.png" />
+		<!-- Apple touch icon -->
+		<link rel="apple-touch-icon" href="assets/images/logo/logos.png" />
+		<!-- swiper -->
+		<link rel="stylesheet" href="assets/css/swiper-bundle.min.css" />
+		<link rel="stylesheet" href="assets/css/animate.min.css" />
+		<link rel="stylesheet" href="assets/css/splitting.css" />
+		<link rel="stylesheet" href="assets/css/odometer.css" />
+
+		<!-- Bootstrap -->
+		<link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+		<!-- Main css -->
+		<link rel="stylesheet" href="assets/css/main.css" />
+
+
+		
+		<!-- icon  -->
+		<script src="assets/js/iconify-icon.min.js"></script>
+	</head>
+
+	<body>
+		<!--==================== Preloader Start ====================-->
+		<div id="loading">
+			<div id="loading-center">
+				<div id="loading-center-absolute">
+					<span class="loader"></span>
+				</div>
+			</div>
+		</div>
+		<span class="banner-svg-line"></span>
+
+		<!--==================== Preloader End ====================-->
+        <script>
+  // Find the button and the text we want to show/hide
+  const viewMoreBtn = document.querySelector('.view-more-btn');
+  const moreText = document.querySelector('.more-text');
+
+  // Add an event listener for when the button is clicked
+  viewMoreBtn.addEventListener('click', function() {
+    // Show the hidden text
+    moreText.style.display = 'inline';
+    
+    // Hide the "view more" button
+    viewMoreBtn.style.display = 'none';
+  });
+</script>
+	</body>
+</html>
+
+
+<!-- header -->
+<header class="header" id="header">
+	<div class="container">
+		<div class="header-wrap">
+			<!-- logo  -->
+			<div class="logo">
+				<a href="index.html">
+					<img src="assets/images/logo/logo.png" alt="logo" />
+				</a>
+			</div>
+
+			<!-- menu  -->
+			<div class="menu">
+				<ul>
+					<li><a href="#banner">Home</a></li>
+					<li><a href="#recent-project">Work</a></li>
+					<li><a href="#service">Service</a></li>
+					<li><a href="#people-testimonial">Journey</a></li>
+					<!-- <li><a href="#contact">Contact</a></li> -->
+				</ul>
+			</div>
+
+			<!-- action  -->
+			<div class="action">
+				<a href="#contact" class="btn--primary fw--600">Let’s talk</a>
+				<button
+					class="mobile-menu btn--outline"
+					type="button"
+					data-bs-toggle="offcanvas"
+					data-bs-target="#mobile-canvas"
+					aria-controls="mobile-canvas"
+				>
+					<iconify-icon icon="hugeicons:menu-square"></iconify-icon>
+				</button>
+			</div>
+		</div>
+	</div>
+</header>
+<div class="offcanvas offcanvas-start" tabindex="-1" id="mobile-canvas">
+	<div class="offcanvas-header">
+		<div class="logo">
+			<a href="index.html">
+				<img src="assets/images/logo/logo.png" alt="logo" />
+			</a>
+		</div>
+		<button
+			type="button"
+			class="btn-close"
+			data-bs-dismiss="offcanvas"
+			aria-label="Close"
+		></button>
+	</div>
+	<div class="offcanvas-body">
+		<ul class="mobile-menu-list">
+			<li><a href="#header">Home</a></li>
+			<li><a href="#recent-project">Work</a></li>
+			<li><a href="#service">Service</a></li>
+			<li><a href="#people-testimonial">Testimonial</a></li>
+			<li><a href="#contact">Contact</a></li>
+		</ul>
+	</div>
+</div>
+
+
+<!-- banner -->
+<section id="banner">
+	<span class="circle-animate"></span>
+	<span class="start-svg one"></span>
+	<span class="start-svg two"></span>
+	<span class="square-shape one"></span>
+	<span class="circle-animate two"></span>
+	<p class="banner-promo one wow animate__animated animate__fadeInDown">
+	INTEGRATE AI TOOLS
+	</p>
+	<p class="banner-promo two wow animate__animated animate__fadeInDown">
+		AUTOMATE YOUR WORKFLOW
+	</p>
+	<p class="banner-promo three wow animate__animated animate__fadeInDown">
+		BOOST YOUR PRODUCTIVITY
+	</p>
+	<svg
+		xmlns="http://www.w3.org/2000/svg"
+		width="671"
+		height="239"
+		viewBox="0 0 671 239"
+		fill="none"
+		class="animated-svg"
+	>
+		<defs>
+			<!-- Define a mask to create the left-to-right effect -->
+			<mask id="leftToRightMask">
+				<!-- A white rectangle that moves across the SVG to reveal the fill -->
+				<rect
+					x="0"
+					y="0"
+					width="0"
+					height="100%"
+					fill="white"
+					class="mask-rect"
+				/>
+			</mask>
+		</defs>
+
+		<!-- Apply the mask to the path -->
+		<path
+			fill-rule="evenodd"
+			clip-rule="evenodd"
+			d="M681 94.9644V84.6368C669.656 81.5592 658.109 79.1172 646.378 77.3616C602.178 70.7616 556.678 73.0616 513.478 84.8616C470.278 96.6616 429.278 119.462 390.578 143.262C385.515 146.373 380.397 149.546 375.227 152.753C304.111 196.858 223.002 247.162 136.678 225.162C98.278 215.362 63.178 191.662 40.278 159.262C15.678 124.462 5.47803 80.2616 11.578 38.1616C15.6464 10.0828 16.1118 10.2061 16.9792 10.4359C17.4123 10.5507 17.9457 10.692 19.078 7.36155C20.8528 2.14176 18.704 0.000788756 15.9598 2.17905e-07C15.9587 -7.26428e-08 15.9577 -7.26274e-08 15.9567 2.17905e-07C13.4442 0.000722018 10.4337 1.79459 9.478 4.66155C-4.52201 45.6616 -2.92199 91.4616 13.678 131.462C29.278 168.962 58.178 200.062 93.978 219.162C114.744 230.241 138.908 236.912 163.797 239H197.815C204.59 238.431 211.328 237.519 217.978 236.262C264.678 227.462 307.678 205.362 348.078 181.162C358.111 175.126 368.069 168.933 378.03 162.738C407.682 144.296 437.365 125.833 469.178 111.462C511.678 92.2616 558.178 82.6616 604.978 83.7616C630.875 84.3702 656.374 88.1328 681 94.9644Z"
+			fill="#1282EC"
+			fill-opacity="0.1"
+			mask="url(#leftToRightMask)"
+		/>
+	</svg>
+
+	<!-- <div class="years-of-experience">
+		<p class="stars wow animate__animated animate__fadeInUp">
+			<span class="wow animate__animated animate__fadeInLeft"
+				><iconify-icon icon="mingcute:star-fill"></iconify-icon
+			></span>
+			<span class="wow animate__animated animate__fadeInLeft"
+				><iconify-icon icon="mingcute:star-fill"></iconify-icon
+			></span>
+			<span class="wow animate__animated animate__fadeInLeft"
+				><iconify-icon icon="mingcute:star-fill"></iconify-icon
+			></span>
+			<span class="wow animate__animated animate__fadeInLeft"
+				><iconify-icon icon="mingcute:star-fill"></iconify-icon
+			></span>
+			<span class="wow animate__animated animate__fadeInLeft"
+				><iconify-icon icon="mingcute:star-fill"></iconify-icon
+			></span>
+		</p>
+		<h3 class="years wow animate__animated animate__fadeInUp"></h3>
+		<p class="years-text wow animate__animated animate__fadeInUp"></p>
+	</div> -->
+
+	<div class="container">
+		<div class="row-align banner-content gy-20">
+			<div class="col-12">
+				<h1 class="banner-subtitle text-center wow animate__animated animate__fadeInUp">
+					Hi! I'm Pacondo Rote Jr. 
+					<br>
+					LET'S AUTOMATE YOUR TASK WITH AI TOOLS
+				</h3>
+			</div>
+
+			<div class="col-12" >
+				<div class="banner-image wow animate__animated animate__zoomIn">
+					<img
+						data-wow-delay="0.1s"
+						class="wow animate__animated animate__fadeInUp"
+						src="assets/images/banner/Profile.png"
+						alt=""
+					/>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+
+<!-- slider -->
+<section class="slider-company">
+	<div class="container">
+		<div class="swiper mySwiperSliderCompany">
+			<div class="swiper-wrapper">
+				<div class="swiper-slide">
+					<img src="assets/images/company/1.png" alt="..." />
+				</div>
+				<div class="swiper-slide">
+					<img src="assets/images/company/2.png" alt="..." />
+				</div>
+				<div class="swiper-slide">
+					<img src="assets/images/company/3.png" alt="..." />
+				</div>
+				<div class="swiper-slide">
+					<img src="assets/images/company/4.png" alt="..." />
+				</div>
+				<div class="swiper-slide">
+					<img src="assets/images/company/5.png" alt="..." />
+				</div>
+				<div class="swiper-slide">
+					<img src="assets/images/company/3.png" alt="..." />
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="container">
+		<div class="swiper mySwiperSliderCompanyReverse">
+			<div class="swiper-wrapper">
+				<div class="swiper-slide">
+					<img src="assets/images/company/6.png" alt="..." />
+				</div>
+				<div class="swiper-slide">
+					<img src="assets/images/company/7.png" alt="..." />
+				</div>
+				<div class="swiper-slide">
+					<img src="assets/images/company/8.png" alt="..." />
+				</div>
+				<div class="swiper-slide">
+					<img src="assets/images/company/9.png" alt="..." />
+				</div>
+				<div class="swiper-slide">
+					<img src="assets/images/company/10.png" alt="..." />
+				</div>
+				<div class="swiper-slide">
+					<img src="assets/images/company/1.png" alt="..." />
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+
+<!-- recent project -->
+<section  class="pt--100" id="recent-project">
+	<div class="container">
+		<div
+			class="row justify-content-center mb-5 wow animate__animated animate__fadeInUp"
+		>
+			<div class="col-md-8">
+				<div class="section-header">
+					<h1 class="section-title">Recent Projects</h1>
+					<p class="section-subtitle" data-wow-delay="0.1s">
+						
+				</div>
+			</div>
+		</div>
+		<div class="row justify-content-center gy-4">
+			<div class="col-12 project-list section2 mb-4">
+				<div class="product-card hover-3d">
+					<div class="img wow animate__animated animate__fadeInUp mb-3">
+						<img class="rounded-4" src="assets/images/project/Automated Sales Lead Processing and AI Outreach Using Zapier.png" alt="" />
+					</div>
+					<div
+						class="d-flex justify-content-between align-items-center wow animate__animated animate__fadeInUp"
+						data-wow-delay="0.1s"
+					>
+						<div class="left">
+							<p class="title" style="font-weight: bold;">Automated Sales Lead Processing and AI Outreach Using Zapier</p>
+
+							<p class="text" style="text-indent: 1em; margin-bottom: 16px;">
+								This project showcases a powerful, end-to-end automation that instantly processes new sales leads. 
+								Using Zapier as the central hub, the system automatically enriches lead data, leverages an AI model 
+								(like GPT-4) to draft a hyper-personalized outreach email, and updates the CRM in real-time. This ensures 
+								that every new lead receives a tailored, impactful first impression within minutes, eliminating manual data 
+								entry and slow response times.
+							</p>
+						<div class="right">
+					
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-6 project-list section2 mb-4">
+				<div class="product-card hover-3d">
+					<div class="img wow animate__animated animate__fadeInLeft mb-3">
+						<img class="rounded-4" src="assets/images/project/Automated Export Account Transaction From Zero  Upload CSV To Asana.png" alt="" />
+					</div>
+					<div
+						class="d-flex justify-content-between align-items-center wow animate__animated animate__fadeInUp"
+						data-wow-delay="0.1s"
+					>
+						<div class="left">
+							<p class="title" style="font-weight: bold">Automated Export Account Transaction From Zero > Upload CSV To Asana</p>
+							<p class="text" style="text-indent: em; margin-bottom: 24px;">
+								Designed and implemented an automated workflow to streamline financial reporting and task management. Using Xero, 
+								Google Sheets, and Asana, I built a system that automatically exports account transactions, processes them into a 
+								structured CSV format, and uploads the results into Asana for task tracking. This automation eliminated manual data 
+								entry, reduced errors, and saved significant time for the team by ensuring real-time visibility of financial data within 
+								project management workflows.
+							</p>
+						</div>
+						<div class="right">
+							<!-- <a href="#" class="btn--outline align-items-center">
+								<span>View Project</span>
+								<span class="d-inline-flex">
+									<iconify-icon icon="cil:arrow-right"></iconify-icon>
+								</span>
+							</a> -->
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-6 project-list section2 mb-4">
+				<div class="product-card hover-3d">
+					<div class="img wow animate__animated animate__fadeInRight mb-3">
+						<img class="rounded-4" src="assets/images/project/Shopify + AI Marketing Automation Expert.png" alt="" />
+					</div>
+					<div
+						class="d-flex justify-content-between align-items-center wow animate__animated animate__fadeInUp"
+						data-wow-delay="0.1s"
+					>
+						<div class="left">
+							<p class="title" style="font-weight: bold">Shopify + AI Marketing Automation Expert</p>
+							<p class="text">
+								This project involved creating a fully automated workflow to 
+								generate marketing ad copy for a Shopify e-commerce store. The 
+								goal was to eliminate the manual effort required to write new ad 
+								content for each product, saving the client time and accelerating their 
+								marketing efforts.
+							</p>
+						</div>
+						<!-- <div class="right">
+							<a href="#" class="btn--outline align-items-center">
+								<span>View Project</span>
+								<span class="d-inline-flex">
+									<iconify-icon icon="cil:arrow-right"></iconify-icon>
+								</span>
+							</a>
+						</div> -->
+					</div>
+				</div>
+			</div>
+			<!-- <div class="col-12 project-list section2 mb-4">
+				<div class="product-card hover-3d">
+					<div class="img wow animate__animated animate__fadeInUp mb-3">
+						<img class="rounded-4" src="assets/images/project/4.png" alt="" />
+					</div>
+					<div
+						class="d-flex justify-content-between align-items-center wow animate__animated animate__fadeInUp"
+						data-wow-delay="0.1s"
+					>
+						<div class="left">
+							<p class="title">Digital Product Design Solution</p>
+							<p class="text">
+								With user-centered approach, the goals was to create .
+							</p>
+						</div>
+						<div class="right">
+							<a href="#" class="btn--outline align-items-center">
+								<span>View Project</span>
+								<span class="d-inline-flex">
+									<iconify-icon icon="cil:arrow-right"></iconify-icon>
+								</span>
+							</a>
+						</div>
+					</div>
+				</div> -->
+			</div>
+		</div>
+	</div>
+</section>
+
+
+<!-- services -->
+<section class="py--100" id="service">
+	<div class="container">
+		<div class="row mb-4 wow animate__animated animate__fadeInUp">
+			<div class="col-md-8">
+				<div class="section-header text-start">
+					<h1 class="section-title text-start">
+						My <span class="marked">Service</span>
+					</h1>
+					<p class="section-subtitle text-start">
+						My service is dedicated to one core mission: 
+						giving you back your most valuable asset—time. I analyze your 
+						unique business processes and build robust automation systems that 
+						handle the repetitive, manual work for you. From lead management and 
+						e-commerce fulfillment to data entry and reporting, I create reliable workflows that 
+						run 24/7, reducing errors and freeing you to concentrate on strategy and growth.
+					</p>
+				</div>
+			</div>
+		</div>
+		<div class="row gy-3">
+			<div class="col-md-6 wow animate__animated animate__fadeInUp">
+				<div class="service-wrap">
+					<div class="service-icon">
+						<iconify-icon
+							class="icon"
+							icon="mdi:workflow"
+						></iconify-icon>
+					</div>
+					<div class="service-content">
+						<h3 class="title">Workflow Design & Integration</h3>
+						<p class="desc">
+							Connecting your everyday apps to work together seamlessly, 
+							eliminating the need to copy-paste data between them.
+						</p>
+					</div>
+
+					<div class="service-action">
+						<a class="link" href="https://drive.google.com/drive/folders/1Op-QvVZv0kNIfm6r2x5ilKuSaK4cVHCA">
+							<span>View</span>
+							<iconify-icon
+								class="icon"
+								icon="lsicon:double-arrow-right-filled"
+							></iconify-icon>
+						</a>
+					</div>
+				</div>
+			</div>
+			<div
+				class="col-md-6 wow animate__animated animate__fadeInUp"
+				data-wow-delay="0.1s"
+			>
+				<div class="service-wrap">
+					<div class="service-icon">
+						<iconify-icon
+							class="icon"
+							icon="mdi:cart-check"
+						></iconify-icon>
+					</div>
+					<div class="service-content">
+						<h3 class="title">E-commerce Automation</h3>
+						<p class="desc">
+							 Streamlining your Shopify store's operations,
+							  from order fulfillment and inventory updates to customer notifications.
+						</p>
+					</div>
+
+					<div class="service-action">
+						<a class="link" href="https://drive.google.com/drive/folders/1epeTqnMrxy1KOW7H2Bym4RNIhUnxj01M?usp=sharing">
+							<span>View</span>
+							<iconify-icon
+								class="icon"
+								icon="lsicon:double-arrow-right-filled"
+							></iconify-icon>
+						</a>
+					</div>
+				</div>
+			</div>
+			<div
+				class="col-md-6 wow animate__animated animate__fadeInUp"
+				data-wow-delay="0.2s"
+			>
+				<div class="service-wrap">
+					<div class="service-icon">
+						<iconify-icon
+							class="icon"
+							icon="mdi:account-sync-outline"
+						></iconify-icon>
+					</div>
+					<div class="service-content">
+						<h3 class="title">Sales & CRM Automation</h3>
+						<p class="desc">
+							Instantly processing new leads, updating your CRM, 
+							and automating follow-up communications to ensure no opportunity is missed.
+						</p>
+					</div>
+
+					<div class="service-action">
+						<a class="link" href="https://drive.google.com/drive/folders/1HdgYIRsTbNi_Jeb1IIqVgS8LIKcnT-aY">
+							<span>View</span>
+							<iconify-icon
+								class="icon"
+								icon="lsicon:double-arrow-right-filled"
+							></iconify-icon>
+						</a>
+					</div>
+				</div>
+			</div>
+			<div
+				class="col-md-6 wow animate__animated animate__fadeInUp"
+				data-wow-delay="0.3s"
+			>
+				<!-- <div class="service-wrap">
+					<div class="service-icon">
+						<iconify-icon
+							class="icon"
+							icon="mdi:robot"
+						></iconify-icon>
+					</div>
+					<div class="service-content">
+						<h3 class="title">AI Agents</h3>
+						<p class="desc">
+							Going beyond standard automation, I develop autonomous AI agents that operate 
+							independently to achieve complex goals, from conducting market research to triaging 
+							advanced customer support issues and orchestrating multi-step client onboarding processes.
+						</p>
+					</div>
+
+					<div class="service-action">
+						<a class="link" href="#recent-project">
+							<span>View</span>
+							<iconify-icon
+								class="icon"
+								icon="lsicon:double-arrow-right-filled"
+							></iconify-icon>
+						</a>
+					</div>
+				</div> -->
+			</div>
+		</div>
+	</div>
+</section>
+
+
+<!-- faq -->
+
+<section id="people-testimonial" class="pb--100">
+    <div class="container">
+        <div class="row justify-content-center mb--50 wow animate__animated animate__fadeInUp">
+            <div class="col-lg-8">
+                <div class="section-header">
+                    <h1 class="section-title">The Automation Journey</h1>
+                    <p class="section-subtitle">
+                        I follow a structured, four-step process to ensure every automation I build is strategic, robust, and perfectly aligned with your business goals.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="row gy-4 justify-content-center">
+
+            <div class="col-lg-3 col-md-6 wow animate__animated animate__fadeInUp" data-wow-delay="0.1s">
+                <div class="process-card text-center">
+                    <div class="icon-box">
+                        <iconify-icon class="icon" icon="carbon:magnify"></iconify-icon>
+                    </div>
+                    <h4 class="title">1. Discovery & Analysis</h4>
+                    <p class="desc">
+                        We start with a deep dive into your current workflows to identify your biggest pain points and opportunities for automation.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 wow animate__animated animate__fadeInUp" data-wow-delay="0.2s">
+                <div class="process-card text-center">
+                    <div class="icon-box">
+                        <iconify-icon class="icon" icon="mdi:drawing-box"></iconify-icon>
+                    </div>
+                    <h4 class="title">2. Strategy & Blueprint</h4>
+                    <p class="desc">
+                        I design a custom automation blueprint, mapping out the tools and logic needed to solve your specific challenges and achieve your goals.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 wow animate__animated animate__fadeInUp" data-wow-delay="0.3s">
+                <div class="process-card text-center">
+                    <div class="icon-box">
+                        <iconify-icon class="icon" icon="mdi:cogs"></iconify-icon>
+                    </div>
+                    <h4 class="title">3. Implementation & Testing</h4>
+                    <p class="desc">
+                        I build and rigorously test the workflows, ensuring they are robust, reliable, and ready to handle the demands of your business.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 wow animate__animated animate__fadeInUp" data-wow-delay="0.4s">
+                <div class="process-card text-center">
+                    <div class="icon-box">
+                        <iconify-icon class="icon" icon="mdi:rocket-launch-outline"></iconify-icon>
+                    </div>
+                    <h4 class="title">4. Launch & Support</h4>
+                    <p class="desc">
+                        After we go live, I provide ongoing support and optimization to ensure your new automated systems run flawlessly and evolve with you.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<style>
+    .process-card {
+        padding: 40px 25px;
+        background-color: #f8f9fa; /* A light grey background */
+        border-radius: 12px;
+        height: 100%;
+        border: 1px solid #e9ecef;
+    }
+    .process-card .icon-box {
+        font-size: 50px;
+        color: var(--primary); /* Uses your site's primary color */
+        margin-bottom: 20px;
+    }
+    .process-card .title {
+        font-size: 1.25rem;
+        font-weight: 600;
+        margin-bottom: 15px;
+    }
+    .process-card .desc {
+        font-size: 1rem;
+        color: #6c757d; /* A softer text color */
+    }
+</style>
+<!-- <section id="people-testimonial" class="pb--100">
+	<div class="container">
+		<div
+			class="row justify-content-center mb--50 wow animate__animated animate__fadeInUp"
+		>
+			<div class="col-lg-8">
+				<div class="section-header">
+					<h1 class="section-title">What people are saying</h1>
+					<p class="section-subtitle">
+						 Your compass to innovation and design excellence. From exploration
+						to execution, this dynamic framework fuels creativity and precision,
+						ensuring your product journey aligns seamlessly with user desires. 
+					</p>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="swiper mySwiperTestUser">
+		<div class="swiper-wrapper">
+			<div class="swiper-slide">
+				<div class="u-testimonial-card">
+					<div class="content">
+						<div class="img">
+							<img src="assets/images/testimonial/1.png" alt="" />
+						</div>
+						<div class="info">
+							<p class="name">Alice Johnson</p>
+							<p class="position">Product Designer</p>
+						</div>
+					</div>
+					<div class="desc">
+						<p>
+							Landify is a game-changer for design teams. The level of
+							customization is incredible!
+						</p>
+					</div>
+				</div>
+			</div>
+			<div class="swiper-slide">
+				<div class="u-testimonial-card">
+					<div class="content">
+						<div class="img">
+							<img src="assets/images/testimonial/2.png" alt="" />
+						</div>
+						<div class="info">
+							<p class="name">Michael Smith</p>
+							<p class="position">Marketing Specialist</p>
+						</div>
+					</div>
+					<div class="desc">
+						<p>
+							Using Landify has significantly improved our workflow. It’s so
+							efficient and intuitive!
+						</p>
+					</div>
+				</div>
+			</div>
+			<div class="swiper-slide">
+				<div class="u-testimonial-card">
+					<div class="content">
+						<div class="img">
+							<img src="assets/images/testimonial/3.png" alt="" />
+						</div>
+						<div class="info">
+							<p class="name">Sarah Lee</p>
+							<p class="position">Creative Director</p>
+						</div>
+					</div>
+					<div class="desc">
+						<p>
+							Our team loves Landify! It simplifies complex processes and helps
+							us focus on creativity.
+						</p>
+					</div>
+				</div>
+			</div>
+			<div class="swiper-slide">
+				<div class="u-testimonial-card">
+					<div class="content">
+						<div class="img">
+							<img src="assets/images/testimonial/4.png" alt="" />
+						</div>
+						<div class="info">
+							<p class="name">David Brown</p>
+							<p class="position">Software Engineer</p>
+						</div>
+					</div>
+					<div class="desc">
+						<p>
+							Landify’s tools are perfect for both beginners and professionals.
+							It’s a must-have!
+						</p>
+					</div>
+				</div>
+			</div>
+			<div class="swiper-slide">
+				<div class="u-testimonial-card">
+					<div class="content">
+						<div class="img">
+							<img src="assets/images/testimonial/5.png" alt="" />
+						</div>
+						<div class="info">
+							<p class="name">Emily Davis</p>
+							<p class="position">Freelance Writer</p>
+						</div>
+					</div>
+					<div class="desc">
+						<p>
+							Landify provides the perfect balance of functionality and ease of
+							use. Highly recommended!
+						</p>
+					</div>
+				</div>
+			</div>
+			<div class="swiper-slide">
+				<div class="u-testimonial-card">
+					<div class="content">
+						<div class="img">
+							<img src="assets/images/testimonial/1.png" alt="" />
+						</div>
+						<div class="info">
+							<p class="name">Chris Taylor</p>
+							<p class="position">UX Researcher</p>
+						</div>
+					</div>
+					<div class="desc">
+						<p>
+							I’ve never seen anything like Landify before. It’s truly
+							innovative and user-focused.
+						</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="swiper mySwiperTestUserReverse">
+		<div class="swiper-wrapper">
+			<div class="swiper-slide">
+				<div class="u-testimonial-card">
+					<div class="content">
+						<div class="img">
+							<img src="assets/images/testimonial/6.png" alt="" />
+						</div>
+						<div class="info">
+							<p class="name">Jane Smith</p>
+							<p class="position">Product Manager</p>
+						</div>
+					</div>
+					<div class="desc">
+						<p>
+							Landify is a game-changer. The ease of use and flexibility in
+							Figma make it my go-to tool!
+						</p>
+					</div>
+				</div>
+			</div>
+			<div class="swiper-slide">
+				<div class="u-testimonial-card">
+					<div class="content">
+						<div class="img">
+							<img src="assets/images/testimonial/7.png" alt="" />
+						</div>
+						<div class="info">
+							<p class="name">Emily Johnson</p>
+							<p class="position">Designer</p>
+						</div>
+					</div>
+					<div class="desc">
+						<p>
+							Landify's features are a perfect blend of innovation and
+							practicality. Love it!
+						</p>
+					</div>
+				</div>
+			</div>
+			<div class="swiper-slide">
+				<div class="u-testimonial-card">
+					<div class="content">
+						<div class="img">
+							<img src="assets/images/testimonial/8.png" alt="" />
+						</div>
+						<div class="info">
+							<p class="name">Michael Brown</p>
+							<p class="position">Developer</p>
+						</div>
+					</div>
+					<div class="desc">
+						<p>
+							Working with Landify is like having a creative assistant. I can't
+							recommend it enough.
+						</p>
+					</div>
+				</div>
+			</div>
+			<div class="swiper-slide">
+				<div class="u-testimonial-card">
+					<div class="content">
+						<div class="img">
+							<img src="assets/images/testimonial/9.png" alt="" />
+						</div>
+						<div class="info">
+							<p class="name">Sarah Taylor</p>
+							<p class="position">Marketing Head</p>
+						</div>
+					</div>
+					<div class="desc">
+						<p>
+							I've achieved so much more with Landify. It's a must-have for
+							marketers everywhere.
+						</p>
+					</div>
+				</div>
+			</div>
+			<div class="swiper-slide">
+				<div class="u-testimonial-card">
+					<div class="content">
+						<div class="img">
+							<img src="assets/images/testimonial/1.png" alt="" />
+						</div>
+						<div class="info">
+							<p class="name">Daniel Harris</p>
+							<p class="position">CEO</p>
+						</div>
+					</div>
+					<div class="desc">
+						<p>
+							With Landify, my team's workflow has become seamless. It's an
+							incredible tool!
+						</p>
+					</div>
+				</div>
+			</div>
+			<div class="swiper-slide">
+				<div class="u-testimonial-card">
+					<div class="content">
+						<div class="img">
+							<img src="assets/images/testimonial/2.png" alt="" />
+						</div>
+						<div class="info">
+							<p class="name">Olivia Wilson</p>
+							<p class="position">Creative Director</p>
+						</div>
+					</div>
+					<div class="desc">
+						<p>
+							Landify helped us bring our vision to life effortlessly. A
+							revolutionary tool indeed!
+						</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section> -->
+
+
+<!-- blog -->
+<!-- <section id="blog" class="py--100 bg--primary-light">
+	<div class="container">
+		<div
+			class="row gy-4 mb--50 justify-content-between align-items-end wow animate__animated animate__fadeIn"
+		>
+			<div class="col-md-6 left">
+				<div class="section-header">
+					<h1 class="section-title text-start">What people are saying</h1>
+					<p class="section-subtitle text-start">
+						Your compass to innovation and design excellence. From exploration
+						to execution, this dynamic framework fuels creativity and precision,
+						ensuring your product journey aligns seamlessly with user desires.
+					</p>
+				</div>
+			</div>
+			<div class="col-md-6 right d-flex justify-content-md-end">
+				<a href="#" class="btn--outline align-items-center">
+					<span>View All</span>
+					<span class="d-inline-flex">
+						<iconify-icon icon="cil:arrow-right"></iconify-icon>
+					</span>
+				</a>
+			</div>
+		</div>
+
+		<div class="row gy-4">
+			<div
+				class="col-md-6 col-lg-4 wow animate__animated animate__fadeIn"
+				data-wow-delay="0.1s"
+			>
+				<div class="blog-card">
+					<div class="date-box">
+						<p class="date">25</p>
+						<p class="time">May</p>
+					</div>
+					<a href="#" class="img">
+						<img src="assets/images/blog/1.png" alt="" />
+					</a>
+					<div class="content">
+						<a href="#" class="title">Digital Product Design Solution</a>
+						<p class="text">
+							With user-centered approach, the goals was to create. he goals was
+							to create .
+						</p>
+					</div>
+
+					<div class="action">
+						<a href="#" class="link align-items-center">
+							<span>Read More</span>
+							<span class="d-inline-flex">
+								<iconify-icon
+									icon="lsicon:double-arrow-right-filled"
+								></iconify-icon>
+							</span>
+						</a>
+					</div>
+				</div>
+			</div>
+			<div
+				class="col-md-6 col-lg-4 wow animate__animated animate__fadeIn"
+				data-wow-delay="0.2s"
+			>
+				<div class="blog-card">
+					<div class="date-box">
+						<p class="date">25</p>
+						<p class="time">May</p>
+					</div>
+					<a href="#" class="img">
+						<img src="assets/images/blog/1.png" alt="" />
+					</a>
+					<div class="content">
+						<a href="#" class="title">Digital Product Design Solution</a>
+						<p class="text">
+							With user-centered approach, the goals was to create. he goals was
+							to create .
+						</p>
+					</div>
+
+					<div class="action">
+						<a href="#" class="link align-items-center">
+							<span>Read More</span>
+							<span class="d-inline-flex">
+								<iconify-icon
+									icon="lsicon:double-arrow-right-filled"
+								></iconify-icon>
+							</span>
+						</a>
+					</div>
+				</div>
+			</div>
+			<div
+				class="col-md-6 col-lg-4 wow animate__animated animate__fadeIn"
+				data-wow-delay="0.3s"
+			>
+				<div class="blog-card">
+					<div class="date-box">
+						<p class="date">25</p>
+						<p class="time">May</p>
+					</div>
+					<a href="#" class="img">
+						<img src="assets/images/blog/1.png" alt="" />
+					</a>
+					<div class="content">
+						<a href="#" class="title">Digital Product Design Solution</a>
+						<p class="text">
+							With user-centered approach, the goals was to create. he goals was
+							to create .
+						</p>
+					</div>
+
+					<div class="action">
+						<a href="#" class="link align-items-center">
+							<span>Read More</span>
+							<span class="d-inline-flex">
+								<iconify-icon
+									icon="lsicon:double-arrow-right-filled"
+								></iconify-icon>
+							</span>
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section> -->
+
+
+<!-- contact  -->
+<section id="contact" class="py--100">
+	<div class="container">
+		<div class="row gy-4 wow animate__animated animate__fadeInUp">
+			<div class="col-md-6">
+				<div class="section-header mb-5">
+					<h1 class="section-title text-start">Your Automation Partner</h1>
+					<p class="section-subtitle text-start">
+						AI Automation Specialist dedicated to helping businesses save time 
+						and boost productivity. I leverage powerful tools like Zapier, Make.com, 
+						Shopify, and Hubstaff to streamline your workflows, so you can focus on 
+						what matters most: growing your business.
+					</p>
+				</div>
+
+				<div class="my-image wow animate__animated animate__fadeInUp">
+					<img
+						class="img-fluid rounded-4"
+						src="assets\images\my-image\1.png"
+						alt=""
+					/>
+				</div>
+			</div>
+
+			<div class="col-md-6">
+				<form action="https://formsubmit.co/paksrote@gmail.com" method="POST" class="row contact-form gy-4">
+
+				<div class="col-12"><h1>Contact</h1></div>
+
+				<div class="col-sm-6">
+					<div class="form-item">
+					<iconify-icon class="icon" icon="mdi:person-circle-outline"></iconify-icon>
+					<input type="text" name="Full Name" class="form-control" placeholder="Full name" required />
+					</div>
+				</div>
+
+				<div class="col-sm-6">
+					<div class="form-item">
+					<iconify-icon class="icon" icon="ic:outline-email"></iconify-icon>
+					<input type="email" name="Email" class="form-control" placeholder="Email" required />
+					</div>
+				</div>
+
+				<div class="col-sm-6">
+					<div class="form-item">
+					<iconify-icon class="icon" icon="solar:phone-linear"></iconify-icon>
+					<input type="text" name="Phone" class="form-control" placeholder="Phone" />
+					</div>
+				</div>
+
+				<div class="col-sm-6 wow animate__animated animate__fadeInUp" data-wow-delay="0.4s">
+					<div class="form-item">
+						<iconify-icon class="icon" icon="mdi:service-toolbox"></iconify-icon>
+						
+						<select name="Service" class="form-control" required>
+						<option value="" disabled selected>Select a Service</option>
+						<option value="Workflow Design & Integration">Workflow Design & Integration</option>
+						<option value="E-commerce Automation">E-commerce Automation</option>
+						<option value="Sales & CRM Automation">Sales & CRM Automation</option>
+						<option value="AI Agent Development">AI Agent Development</option>
+						<option value="Custom AI Solutions">Custom AI Solutions</option>
+						</select>
+
+					</div>
+				</div>
+
+				<div class="col-12">
+					<div class="form-item align-items-start">
+					<iconify-icon class="icon mt-2" icon="lineicons:message-2"></iconify-icon>
+					<textarea placeholder="Message" name="Message" class="form-control" rows="6" required></textarea>
+					</div>
+				</div>
+
+				<div class="col-12 text-center">
+					<button type="submit" class="btn--primary justify-content-center rounded-0 w-100 text-center">
+					Submit
+					</button>
+				</div>
+				</form>
+			</div>
+		</div>
+	</div>
+</section>
+
+
+<!-- footer -->
+<footer id="footer">
+	<div class="container-fluid">
+		<div class="row gy-4">
+			<div class="col-md-3">
+				<div class="footer-side-1">
+					<a href="index.html">
+						<img src="assets/images/logo/logos.png" alt="" />
+					</a>
+					<div class="content-area">
+						<p class="text">
+							I bridge the gap between your most critical business apps.
+    						As an AI Automation Specialist, I create powerful, seamless
+     						workflows that connect your software, automate your processes,
+      						and unlock new levels of productivity for your business.
+						</p>
+					</div>
+				</div>
+			</div>
+			<div class="col-4 col-md-3">
+				<div class="footer-side-2 mb-5">
+					<div class="title-box">
+						<h4 class="title">Service</h4>
+					</div>
+					<div class="content-area">
+						<ul class="footer-link">
+							<li><a class="active" href="#about-me">Insurance</a></li>
+							<li><a href="#service">SEO</a></li>
+							<li><a href="#testimonial">Mail Marketing</a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="footer-side-3">
+					<div class="content-area">
+						<ul class="d-flex flex-column gap-4">
+							<li>
+								<div class="footer-contact-info">
+									<div class="icon">
+										<iconify-icon
+											class="icon"
+											icon="tdesign:location-filled"
+										></iconify-icon>
+									</div>
+									<div class="details">
+										<a href="https://www.google.com/maps/@10.6931241,124.8125869,14.75z?entry=ttu&g_ep=EgoyMDI1MDgyNC4wIKXMDSoASAFQAw%3D%3D" class="title">Baybay City</a>
+										<p class="subtext">Leyte, Philippines</p>
+									</div>
+								</div>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			<div class="col-8 col-md-3">
+				
+			</div>
+
+			<div class="col-md-3">
+				<div class="footer-side-4">
+					<div class="title-box mb-4">
+						<h4 class="title">Agency</h4>
+						<p class="subtext">
+							Feel free to reach out if you want to collaborate with us, or
+							simply chat.
+						</p>
+					</div>
+					<div class="content-area">
+						<form action="">
+							<div class="email-subscribe">
+								<input type="email" placeholder="Enter your mail" />
+								<button type="submit">
+									<iconify-icon icon="solar:arrow-right-outline"></iconify-icon>
+								</button>
+							</div>
+						</form>
+						<ul class="footer-social">
+							<li>
+								<a href="mailto:paksrote@gmail.com">
+									<iconify-icon icon="mdi:gmail"></iconify-icon>
+								</a>
+							<li>
+								<a href="https://www.linkedin.com/in/pacondo-rote-49840b306/">
+									<iconify-icon icon="mdi:linkedin"></iconify-icon>
+								</a>
+							<li>
+								<a href="https://www.facebook.com/donpacondo4">
+									<iconify-icon icon="mdi:facebook"></iconify-icon>
+								</a>
+							</li>
+
+						</ul>
+					</div>
+				</div>
+			</div>
+
+			<div class="col-12">
+
+			</div>
+		</div>
+	</div>
+</footer>
+
+
+<!-- template bottom -->
+<!-- Jquery js -->
+<script src="assets/js/jquery-3.7.1.min.js"></script>
+<!-- Bootstrap Js -->
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<!-- swiper Js -->
+<script src="assets/js/swiper-bundle.min.js"></script>
+<script src="assets/js/odometer.min.js"></script>
+<script src="assets/js/splitting.min.js"></script>
+<script src="assets/js/wow.min.js"></script>
+<script src="assets/js/jquery.appear.min.js"></script>
+<script src="assets/js/gsap.min.js"></script>
+<script src="assets/js/scroll-trigger.min.js"></script>
+<script src="assets/js/scroll-to-plugin.min.js"></script>
+<!-- main js -->
+<script src="assets/js/main.js"></script>
+
+<script>
+    // SCRIPT 1: Scroll to top on refresh
+    if (history.scrollRestoration) {
+        history.scrollRestoration = 'manual';
+    }
+    window.addEventListener('DOMContentLoaded', () => {
+        window.scrollTo(0, 0);
+    });
+
+    document.addEventListener("DOMContentLoaded", () => {
+        
+        // SCRIPT 2: Logic for "View More" buttons
+        const viewMoreBtn = document.querySelector('.view-more-btn');
+        const moreText = document.querySelector('.more-text');
+        if (viewMoreBtn && moreText) {
+            viewMoreBtn.addEventListener('click', function() {
+                moreText.style.display = 'inline';
+                viewMoreBtn.style.display = 'none';
+            });
+        }
+
+        // SCRIPT 3: Logic for Active Navigation Link Highlighting
+        const sections = document.querySelectorAll("section[id]");
+        const navLinks = document.querySelectorAll(".menu ul li a");
+        if(sections.length && navLinks.length) {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        navLinks.forEach(link => {
+                            link.classList.remove('active-link');
+                        });
+                        const activeLink = document.querySelector(`.menu a[href="#${entry.target.id}"]`);
+                        if (activeLink) {
+                            activeLink.classList.add('active-link');
+                        }
+                    }
+                });
+            }, {
+                // FIX: Lowered threshold to 30% to work with shorter sections
+                threshold: 0.3 
+            });
+            sections.forEach(section => {
+                observer.observe(section);
+            });
+        }
+    });
+</script>
+
+
+</body>
+
+
+</html>
